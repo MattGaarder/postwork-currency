@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Currency Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Quick Currency Converter</h1>
+        <form id="form">
+            <label>
+                Amount
+                <input type="number" id="amount" step="0.1" min="0" placeholder="100" required>
+            </label>
+            <label>
+                From
+                <select id="from"></select>
+            </label>
+            <label>
+                To
+                <select id="to"></select>
+            </label>
+            <button type="submit">Convert</button>
+        </form>
+        <div id="output" class="output">Enter an amount and choose currencies</div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
